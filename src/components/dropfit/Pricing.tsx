@@ -12,7 +12,7 @@ const tiers = [
   {
     name: "Brand",
     qty: "200 – 999",
-    perks: ["Tarif dégressif", "Personnalisation possible", "Échantillon offert", "Étiquettes tissées"],
+    perks: ["Tarif dégressif", "Personnalisation possible", "Étiquettes tissées", "Délai prioritaire"],
     featured: true,
   },
   {

@@ -3,7 +3,7 @@ import { MessageCircle, FileText, Factory, Truck } from "lucide-react";
 
 const steps = [
   { icon: MessageCircle, t: "Contact WhatsApp", d: "Envoyez votre besoin : produits, quantités, customisation." },
-  { icon: FileText, t: "Devis & échantillon", d: "Réponse sous 24h. Échantillon physique disponible." },
+  { icon: FileText, t: "Devis personnalisé", d: "Réponse sous 24h avec tarifs et délais détaillés." },
   { icon: Factory, t: "Production", d: "Délais 7 à 21 jours selon volume et personnalisation." },
   { icon: Truck, t: "Livraison", d: "Maroc, Afrique, Europe. Suivi de bout en bout." },
 ];

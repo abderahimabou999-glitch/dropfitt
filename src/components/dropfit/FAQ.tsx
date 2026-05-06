@@ -6,7 +6,7 @@ const faqs = [
   { q: "Puis-je personnaliser les produits ?", a: "Absolument. DTG, sérigraphie, broderie, embossing, étiquettes tissées, packaging marqué — tout est possible selon votre quantité." },
   { q: "Quels tissus utilisez-vous ?", a: "Coton peigné 100% (turc et marocain premium), French Terry et Brushed Fleece pour les hoodies, grammages de 180 à 450 GSM selon le produit." },
   { q: "Comment passer commande ?", a: "Le plus simple : WhatsApp. Envoyez votre demande, recevez un devis sous 24h, validez, on lance la production." },
-  { q: "Proposez-vous des échantillons ?", a: "Oui, échantillons disponibles à l'unité. Offerts à partir du palier Brand (200 pièces+)." },
+  { q: "Quels sont vos délais de production ?", a: "Entre 7 et 21 jours selon le volume et le niveau de personnalisation. Production prioritaire disponible sur le palier Scale." },
 ];
 
 export const FAQ = () => {

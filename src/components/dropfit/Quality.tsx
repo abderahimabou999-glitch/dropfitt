@@ -54,7 +54,7 @@ export const Quality = ({ whatsappUrl }: { whatsappUrl: string }) => {
             ))}
           </ul>
           <Button asChild variant="hero" size="lg">
-            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">Demander un échantillon</a>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">Nous contacter sur WhatsApp</a>
           </Button>
         </div>
       </div>

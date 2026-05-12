@@ -38,14 +38,14 @@ export const Products = ({ whatsappUrl }: { whatsappUrl: string }) => {
   return (
     <section id="produits" className="relative py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-16">
-          <div>
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14 lg:mb-16">
+          <div className="max-w-2xl">
             <div className="font-mono-label text-xs text-muted-foreground mb-4">// 01 — NOTRE GAMME</div>
-            <h2 className="font-display font-bold text-4xl sm:text-5xl lg:text-6xl max-w-2xl">
-              Le blank, fait pour devenir <span className="text-gradient">votre marque.</span>
+            <h2 className="font-display font-bold tracking-tight text-4xl sm:text-5xl lg:text-6xl leading-[1.05]">
+              Une gamme courte. <span className="text-gradient">Une qualité longue.</span>
             </h2>
           </div>
-          <p className="text-muted-foreground max-w-md">
+          <p className="text-muted-foreground max-w-md text-base">
             Une sélection ultra-réduite, pensée pour les marques streetwear exigeantes.
             Chaque pièce est prête à être brandée.
           </p>

@@ -31,12 +31,12 @@ export const Footer = ({ whatsappUrl }: { whatsappUrl: string }) => {
           <ul className="space-y-3 text-sm">
             <li>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <MessageCircle size={14} /> WhatsApp
+                <MessageCircle size={14} /> +212 6 XX XX XX XX
               </a>
             </li>
             <li>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Instagram size={14} /> Instagram
+              <a href="https://instagram.com/dropfit.ma" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Instagram size={14} /> @dropfit.ma
               </a>
             </li>
             <li>

@@ -35,7 +35,7 @@ export const Pricing = ({ whatsappUrl }: { whatsappUrl: string }) => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 pt-4">
           {tiers.map((t, i) => (
             <motion.div
               key={t.name}

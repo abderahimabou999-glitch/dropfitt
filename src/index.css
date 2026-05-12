@@ -6,43 +6,43 @@
 
 @layer base {
   :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
 
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 98%;
+    --card: 0 0% 4.3%;
+    --card-foreground: 0 0% 100%;
 
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 0 0% 4.3%;
+    --popover-foreground: 0 0% 100%;
 
-    --primary: 263 85% 60%;
+    --primary: 263 84% 64%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 270 90% 70%;
+    --primary-glow: 271 91% 70%;
 
-    --secondary: 0 0% 10%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 60%;
+    --muted: 0 0% 9%;
+    --muted-foreground: 240 5% 65%;
 
-    --accent: 263 85% 60%;
+    --accent: 263 84% 64%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 0 0% 14%;
-    --input: 0 0% 14%;
-    --ring: 263 85% 60%;
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
+    --ring: 263 84% 64%;
 
-    --radius: 0.75rem;
+    --radius: 1rem;
 
-    --gradient-primary: linear-gradient(135deg, hsl(263 85% 60%), hsl(280 90% 65%));
-    --gradient-dark: linear-gradient(180deg, hsl(0 0% 4%), hsl(0 0% 7%));
-    --gradient-radial: radial-gradient(ellipse at top, hsl(263 85% 60% / 0.15), transparent 60%);
+    --gradient-primary: linear-gradient(135deg, hsl(263 84% 64%), hsl(271 91% 70%));
+    --gradient-dark: linear-gradient(180deg, hsl(0 0% 0%), hsl(0 0% 4.3%));
+    --gradient-radial: radial-gradient(ellipse at top, hsl(263 84% 64% / 0.18), transparent 60%);
 
-    --shadow-glow: 0 0 60px hsl(263 85% 60% / 0.3);
-    --shadow-elegant: 0 20px 60px -20px hsl(0 0% 0% / 0.6);
+    --shadow-glow: 0 10px 40px -10px hsl(263 84% 64% / 0.5);
+    --shadow-elegant: 0 20px 60px -20px hsl(0 0% 0% / 0.8);
 
     --sidebar-background: 0 0% 4%;
     --sidebar-foreground: 0 0% 98%;
@@ -59,7 +59,8 @@
   * {
     @apply border-border;
   }
-  html {
+  html, body {
+    @apply overflow-x-hidden;
     scroll-behavior: smooth;
   }
   body {
@@ -67,6 +68,13 @@
     font-family: 'Inter', system-ui, sans-serif;
     font-feature-settings: 'cv11', 'ss01';
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection {
+    @apply bg-primary/30 text-foreground;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
   }
   h1, h2, h3, h4 {
     font-family: 'Space Grotesk', 'Inter', sans-serif;
